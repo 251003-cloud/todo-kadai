@@ -6,6 +6,7 @@ import { appName } from '@/lib/config'
 
 const links = [
   { href: '/', label: 'TODO' },
+  { href: '/calendar', label: 'カレンダー' },
   { href: '/help', label: '使い方' },
   { href: '/about', label: 'このアプリについて' },
   { href: '/tips', label: 'コツ' } ,

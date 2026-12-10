@@ -12,9 +12,11 @@
     "test:coverage": "jest --coverage"
   },
   "dependencies": {
+    "@fullcalendar/react": "^7.1.5",
     "next": "16.3.6",
     "react": "19.2.8",
-    "react-dom": "19.2.8"
+    "react-dom": "19.2.8",
+    "temporal-polyfill": "^1.0.9"
   },
   "devDependencies": {
     "@testing-library/dom": "^10.4.2",
