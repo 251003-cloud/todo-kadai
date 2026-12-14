@@ -1,6 +1,6 @@
 import { render, screen, fireEvent } from '@testing-library/react'
 import '@testing-library/jest-dom'
-import Calendar from './Calendar'
+import Calendar from '../root'
 
 jest.mock('@fullcalendar/react/skeleton.css', () => ({}))
 jest.mock('@fullcalendar/react/daygrid', () => ({}))

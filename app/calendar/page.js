@@ -1,4 +1,4 @@
-import Calendar from './Calendar'
+import Calendar from '../root'
 
 export const metadata = {
   title: 'カレンダー',
