@@ -10,22 +10,18 @@ const links = [
   { href: '/calendar', label: 'カレンダー' },
   { href: '/help', label: '使い方' },
   { href: '/about', label: 'このアプリについて' },
-  { href: '/tips', label: 'コツ' },
+  { href: '/tips', label: 'コツ' } ,
 ]
 
 export default function Header() {
   const pathname = usePathname()
 
   return (
-    <header>
-      <Link href="/" className="app-name">
-        {appName}
-      </Link>
-
-      <nav aria-label="メインナビゲーション">
+    <header className="header">
+      <span className="app-name">{appName}</span>
+      <nav>
         {links.map((link) => {
           const isCurrent = isCurrentPath(pathname, link.href)
-
           return (
             <Link
               key={link.href}
